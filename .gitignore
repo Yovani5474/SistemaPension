@@ -1,0 +1,58 @@
+# Base de datos
+*.db
+pension_colegio.db
+
+# Archivos de respaldo
+backups/
+*.backup
+
+# Logs del sistema
+logs/
+*.log
+
+# Reportes generados
+reportes/
+exports/
+
+# Archivos temporales de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Archivos temporales del sistema
+.DS_Store
+Thumbs.db
+*.tmp
+*.temp
+
+# Configuración local
+config_local.py
+settings_local.py
+
+# Archivos de IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Archivos de prueba
+test_*.py
+*_test.py
